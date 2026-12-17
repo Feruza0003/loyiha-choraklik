@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="algaritm"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 10:50:43 "/>
+        <attribute name="created" value="dXNlcjtXSU4tU1ZJSTk4VTRJUDE7MjAyNi0xMi0xNzsiMTA6NDA6MzIgIjsyNjgz"/>
+        <attribute name="edited" value="dXNlcjtXSU4tU1ZJSTk4VTRJUDE7MjAyNi0xMi0xNzsiMTA6NTA6NDMgIjsxOzI3OTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, S, P" type="Integer" array="False" size=""/>
+            <output expression="&quot;enini kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;bo'yini kiriting&quot;" newline="True"/>
+            <input variable="b"/>
+            <assign variable="S" expression="a*b"/>
+            <assign variable="P" expression="(a+b)*2"/>
+            <output expression="&quot;yuza&quot;&amp;S" newline="True"/>
+            <output expression="&quot;peremetri&quot;&amp;P" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
